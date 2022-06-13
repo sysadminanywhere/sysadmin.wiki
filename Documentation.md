@@ -1,3 +1,3 @@
 Welcome to the sysadmin wiki!
 
-[FQA](FAQ)
+[FAQ](FAQ)
